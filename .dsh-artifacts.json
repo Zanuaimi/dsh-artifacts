@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "artifacts": {
+    "math-204-final-study-guide-rqq577": {
+      "id": "math-204-final-study-guide-rqq577",
+      "title": "MATH 204 Final Study Guide",
+      "kind": "html",
+      "createdAt": "2026-12-08T22:06:35.391Z",
+      "updatedAt": "2026-12-08T22:06:35.391Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "MATH 204 Linear Algebra final study guide (interactive)"
+    }
+  },
+  "tombstones": []
+}
